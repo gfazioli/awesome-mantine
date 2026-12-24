@@ -4,4 +4,4 @@
 :HL["/awesome-mantine/_next/static/media/0069d14c43d1997c-s.p.380f-mwhk0aej.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/awesome-mantine/_next/static/chunks/2kdwdeup5txld.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"mPR09x_5DoG2Rm2iq2ygJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"MyP5-dokv5B07P7TFnbl1","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
